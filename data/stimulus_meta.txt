@@ -1,0 +1,7 @@
+source_layer    : layer3.5.relu
+total_elements  : 200704
+nonzero_count   : 78284
+zero_count      : 122420
+sparsity_pct    : 97.88
+bitmap_width    : 16
+value_format    : float16 as uint16 hex
