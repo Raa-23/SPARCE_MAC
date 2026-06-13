@@ -1,0 +1,41 @@
+# Compiled simulation binaries
+# Compiled simulation binaries
+sim/tb_popcount
+sim/tb_priority_enc
+sim/tb_decoder
+sim/tb_mac_pipe
+sim/tb_mac_pipe_debug
+sim/tb_mac_pipe_multi
+
+# VCD waveform dumps (large, regeneratable)
+*.vcd
+
+# Synthesis logs (large, regeneratable)
+synth/synth_all.log
+
+# Yosys intermediate JSON (keep netlists, skip JSON)
+synth/**/*.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keep empty sim/ directory tracked
+sim/.gitkeep
